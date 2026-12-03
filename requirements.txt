@@ -1,0 +1,16 @@
+requirements = """
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+reportlab
+pypdf
+"""
+
+(PROJECT_DIR / "requirements.txt").write_text(
+    requirements.strip(),
+    encoding="utf-8"
+)
+
+print("requirements.txt created!")

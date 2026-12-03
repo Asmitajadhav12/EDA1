@@ -1,0 +1,5 @@
+check,passed,detail
+Required transaction_id column exists,True,transaction_id column presence
+No exact duplicate rows remain,True,Exact duplicate rows: 0
+Date columns parsed as datetime,True,"Date columns checked: ['transaction_date', 'delivery_date', 'return_date']"
+Binary fields use nullable integer dtype,True,Recognized Boolean-like fields mapped to Int8

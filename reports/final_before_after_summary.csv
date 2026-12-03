@@ -1,0 +1,5 @@
+metric,before,after
+Rows,2030000,2000000
+Original columns,30,30
+Exact duplicate rows,30000,0
+Missing cells in original columns,7430898,7320247

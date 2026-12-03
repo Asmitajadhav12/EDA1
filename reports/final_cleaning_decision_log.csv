@@ -1,0 +1,7 @@
+area,action,analysis treatment,preservation policy
+Date parsing,Preserved original date strings; parsed ISO year-first and specified day-first formats separately.,Remaining chronology flags are retained and reported.,No automatic row deletion.
+Payment mode,"Mapped recognized labels to COD, UPI, Card, Net Banking and Wallet.",Unmapped or missing values remain missing.,No mode imputation.
+Prices and discounts,Created separate validity and formula-match flags.,Revenue view includes only records passing the defined eligibility criteria.,Original values retained.
+GST,"Created non-negative, non-missing GST eligibility flag.",GST view excludes missing/negative GST.,Original values retained.
+Shipping,"Created non-negative, non-missing shipping eligibility flag.",Shipping view excludes missing/negative shipping.,Original values retained.
+Validation,Compared only original source columns and separated quality flags from business outcomes.,Reports and final dataset exported.,No global deletion of flagged records.

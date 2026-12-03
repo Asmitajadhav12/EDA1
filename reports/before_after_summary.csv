@@ -1,0 +1,5 @@
+metric,before,after
+Rows,2030000,2000000
+Columns,30,48
+Exact duplicate rows,30000,0
+Total missing cells,7430898,7720064

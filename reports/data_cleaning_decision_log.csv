@@ -1,0 +1,16 @@
+phase,issue,action,status,rationale
+Phase 1,Exact duplicate rows,Removed exact full-row duplicates,Completed,Fully identical rows are redundant.
+Phase 1,Conflicting transaction IDs,Flagged; not automatically discarded,Review required,Same ID with differing field values needs source/business-owner decision.
+Phase 1,Missing delivery_date,Retained as missing,Completed,May represent undelivered or unrecorded deliveries.
+Phase 1,Missing ratings,Retained as missing in primary dataset,Completed,Avoids artificial concentration of rating values.
+Phase 1,Missing payment_mode,Retained as missing,Completed,Mode imputation can inflate COD or another mode.
+Phase 1,Missing loyalty_member,Retained as missing,Completed,Unknown membership is not equivalent to No.
+Phase 2,Dates and text,Parsed dates; trimmed and standardized text,Completed with parsing review,Ambiguous date formats may need source confirmation.
+Phase 2,Boolean-like columns,Mapped recognized values to nullable 0/1,Completed with unknown-value review,Unrecognized values remain missing.
+Phase 3,Delivery/return chronology,Created inconsistency flags,Review required,Do not silently rewrite source dates.
+Phase 3,Price/discount mismatch,Created mismatch flag; retained original final_price,Review required,Formula may omit other adjustments.
+Phase 3,Invalid discount,Flagged negative and >100% values,Review required,Correct only with confirmed business rule.
+Phase 3,Delivery days,Recalculated where both dates are valid and chronological,Completed for valid pairs,Invalid date pairs remain flagged.
+Phase 4,Negative shipping / prices / GST,Flagged; retained for audit,Review required,Cause cannot be inferred from values alone.
+Phase 4,Extreme sessions / prices / delivery,Flagged using documented thresholds,Review required,Unusual does not automatically mean invalid.
+Phase 5,Validation and reports,Generated comparison tables and exports,Completed,Review all pending items before final business conclusions.

@@ -1,0 +1,10 @@
+,eligible_records,excluded_or_not_eligible
+valid_product_price_flag,2000000,0
+valid_final_price_flag,1909282,90718
+valid_discount_flag,1809384,190616
+valid_gst_flag,1909282,90718
+valid_shipping_flag,1969926,30074
+price_formula_match_flag,1901539,98461
+valid_revenue_analysis_flag,1720420,279580
+valid_shipping_analysis_flag,1969926,30074
+valid_gst_analysis_flag,1909282,90718
