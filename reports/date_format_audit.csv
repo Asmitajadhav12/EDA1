@@ -1,4 +1,0 @@
-column,raw_non_null,parsed_non_null,parse_failures
-transaction_date,2000000,2000000,0
-delivery_date,1600183,1600183,0
-return_date,300549,300549,0
